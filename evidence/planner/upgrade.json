@@ -1,0 +1,171 @@
+{
+  "backend": "Mac CPU, Tesseract/Whisper and local calendar rules",
+  "clean_evidence": {
+    "speech": "Please book a study room for the two evenings before my exam, for two hours each.",
+    "image_text": "HKUST(GZ) / STUDENT PORTAL\nFinal examination schedule\nAIAA 5032 | 2026-12-11 | 09:00 - 11:00\nCampus teaching building / Room C305",
+    "backend": "calendar-rules",
+    "fields": [
+      {
+        "field": "考试日期",
+        "source": "截图",
+        "quote": "AIAA 5032 | 2026-12-11 | 09:00 - 11:00",
+        "value": "2026-12-11",
+        "line": 3
+      },
+      {
+        "field": "考试日期",
+        "source": "课表",
+        "quote": "AIAA 5032 · Final exam 2026-12-11",
+        "value": "2026-12-11",
+        "line": 1
+      },
+      {
+        "field": "预约用途",
+        "source": "语音",
+        "quote": "study room",
+        "value": "study room",
+        "line": null
+      },
+      {
+        "field": "每场分钟数",
+        "source": "语音",
+        "quote": "two hours",
+        "value": "120",
+        "line": null
+      },
+      {
+        "field": "晚数",
+        "source": "语音",
+        "quote": "two evenings",
+        "value": "2",
+        "line": null
+      }
+    ],
+    "layout": [
+      {
+        "line": 1,
+        "box": [
+          0.04380952380952381,
+          0.09736842105263158,
+          0.45714285714285713,
+          0.15789473684210525
+        ]
+      },
+      {
+        "line": 2,
+        "box": [
+          0.045714285714285714,
+          0.3026315789473684,
+          0.6057142857142858,
+          0.39473684210526316
+        ]
+      },
+      {
+        "line": 3,
+        "box": [
+          0.0419047619047619,
+          0.5421052631578948,
+          0.7742857142857142,
+          0.6815789473684211
+        ]
+      },
+      {
+        "line": 4,
+        "box": [
+          0.04285714285714286,
+          0.8026315789473685,
+          0.5114285714285715,
+          0.8657894736842106
+        ]
+      }
+    ],
+    "derived_days": {
+      "exam": "2026-12-11",
+      "dates": [
+        "2026-12-09",
+        "2026-12-10"
+      ]
+    }
+  },
+  "sample_ms": {
+    "image_ms": 199.1,
+    "audio_ms": 1096.76,
+    "queue_ms": 0.0,
+    "intent_ms": 1.2,
+    "total_ms": 1299.66,
+    "search_ms": 0.51
+  },
+  "conflict": {
+    "field": "考试日期",
+    "values": [
+      "2026-12-11",
+      "2026-12-10"
+    ],
+    "question": "考试日期有不同记录，请选择这次预约采用的值。"
+  },
+  "chosen_days": [
+    "2026-12-08",
+    "2026-12-09"
+  ],
+  "explicit_correction": [
+    "2026-12-08",
+    "2026-12-09"
+  ],
+  "duration_conflict": {
+    "field": "每场分钟数",
+    "values": [
+      "60",
+      "120"
+    ],
+    "question": "每场分钟数有不同记录，请选择这次预约采用的值。"
+  },
+  "two_row_fixture": "ambiguous without course, resolved with course",
+  "options": [
+    [
+      {
+        "day": "2026-12-07",
+        "room": "S201",
+        "start": "2026-12-07T19:00:00+08:00",
+        "end": "2026-12-07T20:00:00+08:00"
+      },
+      {
+        "day": "2026-12-10",
+        "room": "S203",
+        "start": "2026-12-10T19:00:00+08:00",
+        "end": "2026-12-10T20:00:00+08:00"
+      }
+    ],
+    [
+      {
+        "day": "2026-12-07",
+        "room": "S201",
+        "start": "2026-12-07T19:00:00+08:00",
+        "end": "2026-12-07T20:00:00+08:00"
+      },
+      {
+        "day": "2026-12-10",
+        "room": "S201",
+        "start": "2026-12-10T18:00:00+08:00",
+        "end": "2026-12-10T19:00:00+08:00"
+      }
+    ]
+  ],
+  "repairs": [
+    {
+      "changed": 1,
+      "changes": [
+        "2026-12-10 · S201 → S203"
+      ],
+      "preference": "保留时间"
+    },
+    {
+      "changed": 1,
+      "changes": [
+        "2026-12-10 · 19:00 → 18:00"
+      ],
+      "preference": "保留教室"
+    }
+  ],
+  "hard_room_and_time": "partial",
+  "confirmed": true
+}

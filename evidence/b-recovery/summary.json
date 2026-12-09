@@ -1,0 +1,8 @@
+{
+  "backend": "deterministic CPU with structured gold inputs",
+  "infeasible_cases": 13,
+  "offers": 4,
+  "verified_after_consent": 4,
+  "declines_respected": 4,
+  "fresh_request_ids": 4
+}

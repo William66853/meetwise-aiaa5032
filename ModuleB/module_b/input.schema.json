@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/module-b/input.schema.json",
+  "title": "Module B prototype input v0.1",
+  "type": "object", "required": ["task", "context"],
+  "properties": {
+    "task": {"type": "object", "required": ["request_id", "start", "end", "duration_minutes", "participants", "attendees", "equipment"],
+      "properties": {"request_id": {"$ref":"#/$defs/id"}, "start": {"$ref":"#/$defs/time"}, "end": {"$ref":"#/$defs/time"}, "duration_minutes": {"type":"integer","minimum":1}, "slot_minutes": {"type":"integer","minimum":1}, "participants": {"$ref":"#/$defs/nonemptyIds"}, "attendees": {"type":"integer","minimum":1}, "equipment": {"$ref":"#/$defs/ids"}, "preferred_start": {"$ref":"#/$defs/time"}, "preferred_room": {"$ref":"#/$defs/id"}}},
+    "context": {"type":"object", "required":["identity","snapshot_version","participants","rooms","events","working_windows"],
+      "properties": {"identity":{"type":"object","required":["id","verified","permissions"],"properties":{"id":{"$ref":"#/$defs/id"},"verified":{"type":"boolean"},"permissions":{"$ref":"#/$defs/ids"}}}, "snapshot_version":{"$ref":"#/$defs/id"}, "stale":{"type":"boolean"}, "participants":{"$ref":"#/$defs/ids"},
+        "rooms":{"type":"array","items":{"type":"object","required":["id","capacity","equipment"],"properties":{"id":{"$ref":"#/$defs/id"},"capacity":{"type":"integer","minimum":0},"equipment":{"$ref":"#/$defs/ids"}}}},
+        "events":{"type":"array","items":{"type":"object","required":["start","end","room","participants"],"properties":{"start":{"$ref":"#/$defs/time"},"end":{"$ref":"#/$defs/time"},"room":{"$ref":"#/$defs/id"},"participants":{"$ref":"#/$defs/ids"}}}},
+        "working_windows":{"type":"array","minItems":1,"items":{"type":"object","required":["start","end"],"properties":{"start":{"$ref":"#/$defs/time"},"end":{"$ref":"#/$defs/time"}}}}}}
+  },
+  "$defs":{"id":{"type":"string","minLength":1},"ids":{"type":"array","uniqueItems":true,"items":{"$ref":"#/$defs/id"}},"nonemptyIds":{"allOf":[{"$ref":"#/$defs/ids"},{"minItems":1}]},"time":{"type":"string","format":"date-time","pattern":"^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$"}}
+}

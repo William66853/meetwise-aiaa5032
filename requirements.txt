@@ -1,0 +1,2 @@
+# Windows needs the IANA timezone database for zoneinfo.ZoneInfo.
+tzdata==2025.2 ; sys_platform == "win32"

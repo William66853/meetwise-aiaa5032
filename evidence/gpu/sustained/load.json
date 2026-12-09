@@ -1,0 +1,110 @@
+[
+  {
+    "policy": "local_first",
+    "clients": 10,
+    "repeat": 1,
+    "arrival": "sustained",
+    "n": 30,
+    "accepted": 30,
+    "semantic_correct": 30,
+    "elapsed_s": 10.032,
+    "success_per_s": 2.99,
+    "p95_all_ms": 1367.14,
+    "p95_success_ms": 1367.14,
+    "deadline_s": 12.0,
+    "offered_rate": 3.0,
+    "outcomes": {
+      "accepted": 30
+    }
+  },
+  {
+    "policy": "local_first",
+    "clients": 10,
+    "repeat": 2,
+    "arrival": "sustained",
+    "n": 30,
+    "accepted": 30,
+    "semantic_correct": 30,
+    "elapsed_s": 10.061,
+    "success_per_s": 2.982,
+    "p95_all_ms": 1262.09,
+    "p95_success_ms": 1262.09,
+    "deadline_s": 12.0,
+    "offered_rate": 3.0,
+    "outcomes": {
+      "accepted": 30
+    }
+  },
+  {
+    "policy": "local_first",
+    "clients": 10,
+    "repeat": 3,
+    "arrival": "sustained",
+    "n": 30,
+    "accepted": 30,
+    "semantic_correct": 30,
+    "elapsed_s": 10.009,
+    "success_per_s": 2.997,
+    "p95_all_ms": 1296.85,
+    "p95_success_ms": 1296.85,
+    "deadline_s": 12.0,
+    "offered_rate": 3.0,
+    "outcomes": {
+      "accepted": 30
+    }
+  },
+  {
+    "policy": "adaptive",
+    "clients": 10,
+    "repeat": 1,
+    "arrival": "sustained",
+    "n": 30,
+    "accepted": 30,
+    "semantic_correct": 30,
+    "elapsed_s": 10.437,
+    "success_per_s": 2.874,
+    "p95_all_ms": 1436.52,
+    "p95_success_ms": 1436.52,
+    "deadline_s": 12.0,
+    "offered_rate": 3.0,
+    "outcomes": {
+      "accepted": 30
+    }
+  },
+  {
+    "policy": "adaptive",
+    "clients": 10,
+    "repeat": 2,
+    "arrival": "sustained",
+    "n": 30,
+    "accepted": 30,
+    "semantic_correct": 30,
+    "elapsed_s": 10.117,
+    "success_per_s": 2.965,
+    "p95_all_ms": 1356.82,
+    "p95_success_ms": 1356.82,
+    "deadline_s": 12.0,
+    "offered_rate": 3.0,
+    "outcomes": {
+      "accepted": 30
+    }
+  },
+  {
+    "policy": "adaptive",
+    "clients": 10,
+    "repeat": 3,
+    "arrival": "sustained",
+    "n": 30,
+    "accepted": 30,
+    "semantic_correct": 30,
+    "elapsed_s": 10.122,
+    "success_per_s": 2.964,
+    "p95_all_ms": 1278.57,
+    "p95_success_ms": 1278.57,
+    "deadline_s": 12.0,
+    "offered_rate": 3.0,
+    "outcomes": {
+      "accepted": 30
+    }
+  }
+]

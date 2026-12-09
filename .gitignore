@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.db
+*.sqlite*
+.venv/
+综合信息.txt
+服务器登录*

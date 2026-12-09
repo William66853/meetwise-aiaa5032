@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meetwise · 个人规划</title><link rel="stylesheet" href="/planner.css"><script defer src="/planner.js"></script>
+<header><a class="word" href="/">Meetwise<span>●</span></a><nav><a class="on" href="/">个人规划</a><a href="/legacy">会议助手</a><a href="/operations">运行监控</a></nav><div class="user"><b>DS</b><div>Demo Student<small>学生 · 演示账户</small></div></div></header>
+<main><div class="intro"><div><small>HKUST(GZ)　/　STUDENT WORKSPACE</small><h1>我的规划工作台</h1><p>课程、考试和预约，都在你的个人日历里。</p></div><button id="open">＋　发起预约</button></div>
+<section class="layout"><article class="panel"><div class="section"><div><small>WEEKLY CALENDAR</small><h2 id="week">本周课表</h2></div><div><button class="lite" id="prev" aria-label="上一周">‹</button> <button class="lite" id="next" aria-label="下一周">›</button></div></div><div id="calendar"></div><div class="legend"><span>● 课程</span><span>● 考试</span><span>● 已预约</span><span>○ 待确认</span><span>右键日程可编辑或删除</span></div></article>
+<aside><article class="exam" id="exam-card" hidden></article><article class="panel"><div class="section"><h3>我的预约</h3></div><div id="bookings"></div></article><article class="panel"><div class="section"><h3>快速规划</h3></div><div id="examples"></div></article></aside></section>
+<section class="panel composer" id="assistant" hidden><div class="section"><div><small>PLANNING ASSISTANT</small><h2>你想安排什么？</h2></div><button id="close" class="lite">收起</button></div><form id="form"><label for="text">预约要求</label><textarea id="text" placeholder="例如：根据考试截图，给我安排考前两晚的自习室，每晚两小时。"></textarea><div class="files"><label>考试截图 <input id="img" type="file" accept="image/png,image/jpeg,image/webp"></label><label>语音要求 <input id="audio" type="file" accept="audio/*"></label><button class="lite" id="mic" type="button">录音</button></div><div class="row" id="attachments"></div><div class="row"><button type="button" class="text" id="sample">载入考试截图＋语音示例</button><button id="send">生成预约方案 →</button></div></form><div aria-live="polite" id="output"></div></section></main>
+<dialog id="event-menu" aria-label="日程操作">
+  <button id="event-edit">编辑</button><button id="event-delete">删除</button>
+</dialog>
+<dialog id="event-dialog" aria-labelledby="event-heading">
+  <form id="event-form">
+    <h2 id="event-heading"></h2><p id="event-summary"></p>
+    <fieldset id="event-fields">
+      <label>日程名称<input id="event-title" required maxlength="100"></label>
+      <label>日期<input id="event-day" type="date" required></label>
+      <label>开始时间<input id="event-start" type="time" min="08:00" max="22:00" required></label>
+      <label>结束时间<input id="event-end" type="time" min="08:00" max="22:00" required></label>
+      <label>教室<select id="event-room"></select></label>
+    </fieldset>
+    <p id="event-error" role="alert"></p>
+    <div class="row"><button type="button" class="lite" id="event-cancel">取消</button><button id="event-save"></button></div>
+  </form>
+</dialog></html>

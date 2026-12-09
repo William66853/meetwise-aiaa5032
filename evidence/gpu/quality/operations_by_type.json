@@ -1,0 +1,41 @@
+{
+  "explain": {
+    "n": 30,
+    "correct": 30,
+    "accuracy": 1.0,
+    "intent_accuracy": null,
+    "field_micro_f1": null,
+    "clarification_recall": null,
+    "executable_correct": 0,
+    "executable_n": 0,
+    "hard_violations": 0,
+    "returned_candidates": 0,
+    "p95_ms": 343.97
+  },
+  "extract_intent": {
+    "n": 30,
+    "correct": 28,
+    "accuracy": 0.9333,
+    "intent_accuracy": null,
+    "field_micro_f1": null,
+    "clarification_recall": null,
+    "executable_correct": 0,
+    "executable_n": 0,
+    "hard_violations": 0,
+    "returned_candidates": 0,
+    "p95_ms": 1628.9
+  },
+  "extract_slots": {
+    "n": 30,
+    "correct": 28,
+    "accuracy": 0.9333,
+    "intent_accuracy": null,
+    "field_micro_f1": null,
+    "clarification_recall": null,
+    "executable_correct": 0,
+    "executable_n": 0,
+    "hard_violations": 0,
+    "returned_candidates": 0,
+    "p95_ms": 1345.18
+  }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meetwise · Campus scheduling</title>
+    <link rel="stylesheet" href="/meetwise.css" />
+    <script defer src="/meetwise.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">Meetwise</a
+      ><span class="sub">Campus scheduling</span
+      ><a class="structured" href="/structured">Structured scheduler ↗</a>
+    </header>
+    <main>
+      <section class="work">
+        <div class="topline">
+          <span class="eyebrow">Scheduling desk</span><span id="mode"></span>
+        </div>
+        <h1>Find a meeting time.</h1>
+        <p class="intro">
+          Plan around the campus timetable. Include who needs to attend, when
+          you can meet and any room requirements.
+        </p>
+        <div id="thread" aria-live="polite"></div>
+        <form id="composer">
+          <label for="text">Meeting request</label>
+          <textarea
+            id="text"
+            rows="3"
+            maxlength="4000"
+            required
+            placeholder="Schedule a meeting with Prof. Li on December 1…"
+          ></textarea>
+          <div class="actions">
+            <button type="button" id="example" class="link">Use example</button
+            ><button id="send" type="submit">Send request ↗</button>
+          </div>
+        </form>
+        <div class="actions">
+          <button class="link" id="reset" type="button">New conversation</button
+          ><button class="link" id="replay" type="button" hidden>
+            Replay GPU demo
+          </button>
+        </div>
+      </section>
+      <aside>
+        <section>
+          <span class="eyebrow">Timetable</span>
+          <h2>Tuesday, 1 December</h2>
+          <p>2026 · Asia/Shanghai · 08:00–18:00</p>
+          <div class="event">
+            <time>10:00–11:00</time><strong>R201</strong><small>Prof. Li</small>
+          </div>
+          <div class="event">
+            <time>14:00–15:00</time><strong>R305</strong
+            ><small>Chen and Wu</small>
+          </div>
+          <p class="directory">Demo directory · Prof. Li, Chen, Wu, Jiang</p>
+        </section>
+        <section>
+          <span class="eyebrow">Agent decisions</span>
+          <div id="trace" aria-live="polite">
+            <p>Decisions appear when you send a request.</p>
+          </div>
+        </section>
+      </aside>
+    </main>
+    <footer>
+      Meetwise · AIAA 5032 <span>Recommendations on a synthetic timetable</span>
+    </footer>
+  </body>
+</html>

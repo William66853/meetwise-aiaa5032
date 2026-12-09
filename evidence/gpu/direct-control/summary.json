@@ -1,0 +1,22 @@
+{
+  "design": "Supplementary paired control, added after the original direct extraction prompt failed validation. Same 90 held-out inputs, model and scoring. Only the prompt states the four intent values already required by the validator.",
+  "original_prompt": "Directly interpret the English meeting request. Return JSON with intent, date (YYYY-MM-DD), start and end (HH:MM, 24-hour), duration (integer minutes), people (canonical IDs from prof-li, chen, wu, jiang), equipment (hard constraints only), and attendees (integer). Use null for missing values and arrays for people and equipment.",
+  "control_prompt": "Directly interpret the English meeting request. Return JSON with intent, date (YYYY-MM-DD), start and end (HH:MM, 24-hour), duration (integer minutes), people (canonical IDs from prof-li, chen, wu, jiang), equipment (hard constraints only), and attendees (integer). Use null for missing values and arrays for people and equipment. The \"intent\" value must be exactly one of \"create\", \"modify\", \"cancel\", or \"query\". Use create to schedule a new meeting, modify to change one, cancel to remove one, and query to look one up.",
+  "statuses": {
+    "parsed": 63,
+    "invalid_output": 27
+  },
+  "score": {
+    "n": 90,
+    "correct": 14,
+    "accuracy": 0.1556,
+    "intent_accuracy": 0.6667,
+    "field_micro_f1": 0.8454,
+    "clarification_recall": 0.0,
+    "executable_correct": 10,
+    "executable_n": 40,
+    "hard_violations": 0,
+    "returned_candidates": 0,
+    "p95_ms": 4737.15
+  }
+}

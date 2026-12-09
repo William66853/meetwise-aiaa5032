@@ -1,0 +1,15 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://example.org/module-b/output.schema.json",
+  "title":"Module B prototype response v0.1",
+  "type":"object",
+  "required":["request_id","snapshot_version","status","candidates","evidence","optimal","elapsed_ms"],
+  "properties":{
+    "request_id":{"type":["string","null"]},"snapshot_version":{"type":["string","null"]},
+    "status":{"enum":["needs_information","feasible","infeasible_proven","timeout","system_error"]},
+    "candidates":{"type":"array","items":{"type":"object","required":["start","end","room","score"],"properties":{"start":{"type":"string","format":"date-time"},"end":{"type":"string","format":"date-time"},"room":{"type":"string"},"score":{"type":"number","minimum":0,"maximum":1}}}},
+    "evidence":{"type":"array","items":{"type":"object","required":["rule"],"properties":{"rule":{"type":"string"}}}},
+    "optimal":{"type":"boolean"},"elapsed_ms":{"type":"number","minimum":0},"checked":{"type":"integer","minimum":0},"search_complete":{"type":"boolean"}
+  },
+  "allOf":[{"if":{"properties":{"status":{"const":"feasible"}},"required":["status"]},"then":{"properties":{"candidates":{"minItems":1}}}},{"if":{"properties":{"status":{"const":"infeasible_proven"}},"required":["status"]},"then":{"required":["search_complete"],"properties":{"search_complete":{"const":true},"candidates":{"maxItems":0}}}},{"if":{"properties":{"status":{"const":"timeout"}},"required":["status"]},"then":{"properties":{"optimal":{"const":false}}}}]
+}

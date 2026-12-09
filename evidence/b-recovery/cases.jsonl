@@ -1,0 +1,13 @@
+{"id": "heldout-000", "original": "infeasible_proven", "offered": false}
+{"id": "heldout-001", "original": "infeasible_proven", "offered": false}
+{"id": "heldout-011", "original": "infeasible_proven", "offered": false}
+{"id": "heldout-021", "original": "infeasible_proven", "offered": true, "verified_recovery": true, "new_request": true, "decline_respected": true}
+{"id": "heldout-024", "original": "infeasible_proven", "offered": false}
+{"id": "heldout-031", "original": "infeasible_proven", "offered": false}
+{"id": "heldout-041", "original": "infeasible_proven", "offered": false}
+{"id": "heldout-051", "original": "infeasible_proven", "offered": true, "verified_recovery": true, "new_request": true, "decline_respected": true}
+{"id": "heldout-060", "original": "infeasible_proven", "offered": true, "verified_recovery": true, "new_request": true, "decline_respected": true}
+{"id": "heldout-063", "original": "infeasible_proven", "offered": false}
+{"id": "heldout-073", "original": "infeasible_proven", "offered": false}
+{"id": "heldout-075", "original": "infeasible_proven", "offered": false}
+{"id": "heldout-082", "original": "infeasible_proven", "offered": true, "verified_recovery": true, "new_request": true, "decline_respected": true}

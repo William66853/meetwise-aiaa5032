@@ -1,0 +1,3252 @@
+{
+  "mode": "cpu_archived_output_replay",
+  "units": "words and punctuation from reserialized JSON",
+  "model": null,
+  "requests": 60,
+  "identical": 60,
+  "summary": {
+    "off": {
+      "rounds": 2305,
+      "drafted": 0,
+      "accepted": 0,
+      "scored_positions": 2305,
+      "length": 2365
+    },
+    "fixed2": {
+      "rounds": 1135,
+      "drafted": 2149,
+      "accepted": 1170,
+      "scored_positions": 3284,
+      "length": 2365
+    },
+    "fixed4": {
+      "rounds": 904,
+      "drafted": 3178,
+      "accepted": 1401,
+      "scored_positions": 4082,
+      "length": 2365
+    },
+    "dynamic": {
+      "rounds": 1024,
+      "drafted": 2242,
+      "accepted": 1281,
+      "scored_positions": 3266,
+      "length": 2365
+    }
+  },
+  "results": [
+    {
+      "id": "heldout-000",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-001",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 22,
+          "scored_positions": 82,
+          "length": 51,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 80,
+          "accepted": 27,
+          "scored_positions": 103,
+          "length": 51,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        },
+        "dynamic": {
+          "rounds": 26,
+          "drafted": 49,
+          "accepted": 24,
+          "scored_positions": 75,
+          "length": 51,
+          "k_histogram": {
+            "2": 9,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        },
+        "off": {
+          "rounds": 50,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 50,
+          "length": 51,
+          "k_histogram": {
+            "0": 50
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        }
+      }
+    },
+    {
+      "id": "heldout-003",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-004",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 30,
+          "drafted": 58,
+          "accepted": 24,
+          "scored_positions": 88,
+          "length": 55,
+          "k_histogram": {
+            "2": 13,
+            "3": 7,
+            "4": 1,
+            "1": 9
+          },
+          "output_hash": "129a80d71ff5aca3ab12808782c520629c8b58135bb8151ecca0d70b691f8fb5"
+        },
+        "off": {
+          "rounds": 54,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 54,
+          "length": 55,
+          "k_histogram": {
+            "0": 54
+          },
+          "output_hash": "129a80d71ff5aca3ab12808782c520629c8b58135bb8151ecca0d70b691f8fb5"
+        },
+        "fixed2": {
+          "rounds": 30,
+          "drafted": 57,
+          "accepted": 24,
+          "scored_positions": 87,
+          "length": 55,
+          "k_histogram": {
+            "2": 30
+          },
+          "output_hash": "129a80d71ff5aca3ab12808782c520629c8b58135bb8151ecca0d70b691f8fb5"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 87,
+          "accepted": 31,
+          "scored_positions": 110,
+          "length": 55,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "129a80d71ff5aca3ab12808782c520629c8b58135bb8151ecca0d70b691f8fb5"
+        }
+      }
+    },
+    {
+      "id": "heldout-006",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-007",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 25,
+          "drafted": 49,
+          "accepted": 24,
+          "scored_positions": 74,
+          "length": 50,
+          "k_histogram": {
+            "2": 25
+          },
+          "output_hash": "f2dfe33767a125ce4c05370a8ed915ed928dc78c417acfd7af773eb5e5aafd83"
+        },
+        "fixed4": {
+          "rounds": 18,
+          "drafted": 69,
+          "accepted": 31,
+          "scored_positions": 87,
+          "length": 50,
+          "k_histogram": {
+            "4": 18
+          },
+          "output_hash": "f2dfe33767a125ce4c05370a8ed915ed928dc78c417acfd7af773eb5e5aafd83"
+        },
+        "dynamic": {
+          "rounds": 21,
+          "drafted": 51,
+          "accepted": 28,
+          "scored_positions": 72,
+          "length": 50,
+          "k_histogram": {
+            "2": 6,
+            "3": 6,
+            "4": 4,
+            "1": 5
+          },
+          "output_hash": "f2dfe33767a125ce4c05370a8ed915ed928dc78c417acfd7af773eb5e5aafd83"
+        },
+        "off": {
+          "rounds": 49,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 49,
+          "length": 50,
+          "k_histogram": {
+            "0": 49
+          },
+          "output_hash": "f2dfe33767a125ce4c05370a8ed915ed928dc78c417acfd7af773eb5e5aafd83"
+        }
+      }
+    },
+    {
+      "id": "heldout-009",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-010",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 26,
+          "drafted": 49,
+          "accepted": 24,
+          "scored_positions": 75,
+          "length": 51,
+          "k_histogram": {
+            "2": 9,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        },
+        "off": {
+          "rounds": 50,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 50,
+          "length": 51,
+          "k_histogram": {
+            "0": 50
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        },
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 22,
+          "scored_positions": 82,
+          "length": 51,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 80,
+          "accepted": 27,
+          "scored_positions": 103,
+          "length": 51,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        }
+      }
+    },
+    {
+      "id": "heldout-012",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-013",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 24,
+          "scored_positions": 82,
+          "length": 53,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "8c26588a5b7cbb8811276c4890eb43ec92127573204a5f8bb013b927209f238f"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 82,
+          "accepted": 29,
+          "scored_positions": 105,
+          "length": 53,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "8c26588a5b7cbb8811276c4890eb43ec92127573204a5f8bb013b927209f238f"
+        },
+        "dynamic": {
+          "rounds": 27,
+          "drafted": 51,
+          "accepted": 25,
+          "scored_positions": 78,
+          "length": 53,
+          "k_histogram": {
+            "2": 10,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "8c26588a5b7cbb8811276c4890eb43ec92127573204a5f8bb013b927209f238f"
+        },
+        "off": {
+          "rounds": 52,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 52,
+          "length": 53,
+          "k_histogram": {
+            "0": 52
+          },
+          "output_hash": "8c26588a5b7cbb8811276c4890eb43ec92127573204a5f8bb013b927209f238f"
+        }
+      }
+    },
+    {
+      "id": "heldout-015",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-016",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 31,
+          "drafted": 61,
+          "accepted": 28,
+          "scored_positions": 92,
+          "length": 60,
+          "k_histogram": {
+            "2": 12,
+            "3": 9,
+            "4": 2,
+            "1": 8
+          },
+          "output_hash": "8f5dee3df8f4ac8e42ac9cf998aa0fe828a0651fba64a00fa8609f8f3ba9fb3d"
+        },
+        "off": {
+          "rounds": 59,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 59,
+          "length": 60,
+          "k_histogram": {
+            "0": 59
+          },
+          "output_hash": "8f5dee3df8f4ac8e42ac9cf998aa0fe828a0651fba64a00fa8609f8f3ba9fb3d"
+        },
+        "fixed2": {
+          "rounds": 32,
+          "drafted": 61,
+          "accepted": 27,
+          "scored_positions": 93,
+          "length": 60,
+          "k_histogram": {
+            "2": 32
+          },
+          "output_hash": "8f5dee3df8f4ac8e42ac9cf998aa0fe828a0651fba64a00fa8609f8f3ba9fb3d"
+        },
+        "fixed4": {
+          "rounds": 27,
+          "drafted": 94,
+          "accepted": 32,
+          "scored_positions": 121,
+          "length": 60,
+          "k_histogram": {
+            "4": 27
+          },
+          "output_hash": "8f5dee3df8f4ac8e42ac9cf998aa0fe828a0651fba64a00fa8609f8f3ba9fb3d"
+        }
+      }
+    },
+    {
+      "id": "heldout-018",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "d8467b0be1df579b223d8f2aa440f867619fcaf46b95dda7889dd734480a0a5e"
+        },
+        "fixed2": {
+          "rounds": 9,
+          "drafted": 16,
+          "accepted": 9,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "2": 9
+          },
+          "output_hash": "d8467b0be1df579b223d8f2aa440f867619fcaf46b95dda7889dd734480a0a5e"
+        },
+        "fixed4": {
+          "rounds": 8,
+          "drafted": 24,
+          "accepted": 10,
+          "scored_positions": 32,
+          "length": 19,
+          "k_histogram": {
+            "4": 8
+          },
+          "output_hash": "d8467b0be1df579b223d8f2aa440f867619fcaf46b95dda7889dd734480a0a5e"
+        },
+        "dynamic": {
+          "rounds": 9,
+          "drafted": 18,
+          "accepted": 9,
+          "scored_positions": 27,
+          "length": 19,
+          "k_histogram": {
+            "2": 5,
+            "3": 3,
+            "1": 1
+          },
+          "output_hash": "d8467b0be1df579b223d8f2aa440f867619fcaf46b95dda7889dd734480a0a5e"
+        }
+      }
+    },
+    {
+      "id": "heldout-019",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 22,
+          "scored_positions": 82,
+          "length": 51,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "4f6af666b4d6befef405b024cda7674fbbd0451a5e162b164656c8876652de67"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 80,
+          "accepted": 27,
+          "scored_positions": 103,
+          "length": 51,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "4f6af666b4d6befef405b024cda7674fbbd0451a5e162b164656c8876652de67"
+        },
+        "dynamic": {
+          "rounds": 26,
+          "drafted": 49,
+          "accepted": 24,
+          "scored_positions": 75,
+          "length": 51,
+          "k_histogram": {
+            "2": 9,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "4f6af666b4d6befef405b024cda7674fbbd0451a5e162b164656c8876652de67"
+        },
+        "off": {
+          "rounds": 50,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 50,
+          "length": 51,
+          "k_histogram": {
+            "0": 50
+          },
+          "output_hash": "4f6af666b4d6befef405b024cda7674fbbd0451a5e162b164656c8876652de67"
+        }
+      }
+    },
+    {
+      "id": "heldout-021",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-022",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 26,
+          "drafted": 49,
+          "accepted": 24,
+          "scored_positions": 75,
+          "length": 51,
+          "k_histogram": {
+            "2": 9,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "fe5749252dedd47c7bc7f5fe282fe08de1ffc9147988adcceba85db3674265ec"
+        },
+        "off": {
+          "rounds": 50,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 50,
+          "length": 51,
+          "k_histogram": {
+            "0": 50
+          },
+          "output_hash": "fe5749252dedd47c7bc7f5fe282fe08de1ffc9147988adcceba85db3674265ec"
+        },
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 22,
+          "scored_positions": 82,
+          "length": 51,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "fe5749252dedd47c7bc7f5fe282fe08de1ffc9147988adcceba85db3674265ec"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 80,
+          "accepted": 27,
+          "scored_positions": 103,
+          "length": 51,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "fe5749252dedd47c7bc7f5fe282fe08de1ffc9147988adcceba85db3674265ec"
+        }
+      }
+    },
+    {
+      "id": "heldout-024",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-025",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 29,
+          "drafted": 56,
+          "accepted": 27,
+          "scored_positions": 85,
+          "length": 57,
+          "k_histogram": {
+            "2": 29
+          },
+          "output_hash": "a736e3eb50f1eb05a359b27a397429ba02b8386f1f5caaa30593bd533949fda3"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 84,
+          "accepted": 33,
+          "scored_positions": 107,
+          "length": 57,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "a736e3eb50f1eb05a359b27a397429ba02b8386f1f5caaa30593bd533949fda3"
+        },
+        "dynamic": {
+          "rounds": 28,
+          "drafted": 55,
+          "accepted": 28,
+          "scored_positions": 83,
+          "length": 57,
+          "k_histogram": {
+            "2": 11,
+            "3": 7,
+            "4": 2,
+            "1": 8
+          },
+          "output_hash": "a736e3eb50f1eb05a359b27a397429ba02b8386f1f5caaa30593bd533949fda3"
+        },
+        "off": {
+          "rounds": 56,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 56,
+          "length": 57,
+          "k_histogram": {
+            "0": 56
+          },
+          "output_hash": "a736e3eb50f1eb05a359b27a397429ba02b8386f1f5caaa30593bd533949fda3"
+        }
+      }
+    },
+    {
+      "id": "heldout-027",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 12,
+          "drafted": 39,
+          "accepted": 24,
+          "scored_positions": 51,
+          "length": 37,
+          "k_histogram": {
+            "4": 12
+          },
+          "output_hash": "d6587a29b7049525d080005f0181577413ad108d38310fac4d7f60285e98edb1"
+        },
+        "dynamic": {
+          "rounds": 13,
+          "drafted": 33,
+          "accepted": 23,
+          "scored_positions": 46,
+          "length": 37,
+          "k_histogram": {
+            "2": 4,
+            "3": 4,
+            "1": 1,
+            "4": 4
+          },
+          "output_hash": "d6587a29b7049525d080005f0181577413ad108d38310fac4d7f60285e98edb1"
+        },
+        "off": {
+          "rounds": 36,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 36,
+          "length": 37,
+          "k_histogram": {
+            "0": 36
+          },
+          "output_hash": "d6587a29b7049525d080005f0181577413ad108d38310fac4d7f60285e98edb1"
+        },
+        "fixed2": {
+          "rounds": 14,
+          "drafted": 26,
+          "accepted": 22,
+          "scored_positions": 40,
+          "length": 37,
+          "k_histogram": {
+            "2": 14
+          },
+          "output_hash": "d6587a29b7049525d080005f0181577413ad108d38310fac4d7f60285e98edb1"
+        }
+      }
+    },
+    {
+      "id": "heldout-028",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 21,
+          "drafted": 52,
+          "accepted": 28,
+          "scored_positions": 73,
+          "length": 50,
+          "k_histogram": {
+            "2": 7,
+            "3": 8,
+            "1": 3,
+            "4": 3
+          },
+          "output_hash": "d304d7438fc3babcaea409ce26a7a0de2faef801e36fac5b546a35ca91a20932"
+        },
+        "off": {
+          "rounds": 49,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 49,
+          "length": 50,
+          "k_histogram": {
+            "0": 49
+          },
+          "output_hash": "d304d7438fc3babcaea409ce26a7a0de2faef801e36fac5b546a35ca91a20932"
+        },
+        "fixed2": {
+          "rounds": 24,
+          "drafted": 47,
+          "accepted": 25,
+          "scored_positions": 71,
+          "length": 50,
+          "k_histogram": {
+            "2": 24
+          },
+          "output_hash": "d304d7438fc3babcaea409ce26a7a0de2faef801e36fac5b546a35ca91a20932"
+        },
+        "fixed4": {
+          "rounds": 18,
+          "drafted": 69,
+          "accepted": 31,
+          "scored_positions": 87,
+          "length": 50,
+          "k_histogram": {
+            "4": 18
+          },
+          "output_hash": "d304d7438fc3babcaea409ce26a7a0de2faef801e36fac5b546a35ca91a20932"
+        }
+      }
+    },
+    {
+      "id": "heldout-030",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-031",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 22,
+          "scored_positions": 82,
+          "length": 51,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 80,
+          "accepted": 27,
+          "scored_positions": 103,
+          "length": 51,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        },
+        "dynamic": {
+          "rounds": 26,
+          "drafted": 49,
+          "accepted": 24,
+          "scored_positions": 75,
+          "length": 51,
+          "k_histogram": {
+            "2": 9,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        },
+        "off": {
+          "rounds": 50,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 50,
+          "length": 51,
+          "k_histogram": {
+            "0": 50
+          },
+          "output_hash": "fcf5c3371c3d676153995a74d9af8b7d20a71a3e072be018e76e0f718950b614"
+        }
+      }
+    },
+    {
+      "id": "heldout-033",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-034",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 29,
+          "drafted": 53,
+          "accepted": 21,
+          "scored_positions": 82,
+          "length": 51,
+          "k_histogram": {
+            "2": 11,
+            "3": 6,
+            "4": 1,
+            "1": 11
+          },
+          "output_hash": "5dd4aa8b2b8028c8db5f75bad39f5b1b91f909ecbead8630cbaf0e5712d8aa20"
+        },
+        "off": {
+          "rounds": 50,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 50,
+          "length": 51,
+          "k_histogram": {
+            "0": 50
+          },
+          "output_hash": "5dd4aa8b2b8028c8db5f75bad39f5b1b91f909ecbead8630cbaf0e5712d8aa20"
+        },
+        "fixed2": {
+          "rounds": 30,
+          "drafted": 57,
+          "accepted": 20,
+          "scored_positions": 87,
+          "length": 51,
+          "k_histogram": {
+            "2": 30
+          },
+          "output_hash": "5dd4aa8b2b8028c8db5f75bad39f5b1b91f909ecbead8630cbaf0e5712d8aa20"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 83,
+          "accepted": 27,
+          "scored_positions": 106,
+          "length": 51,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "5dd4aa8b2b8028c8db5f75bad39f5b1b91f909ecbead8630cbaf0e5712d8aa20"
+        }
+      }
+    },
+    {
+      "id": "heldout-036",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-037",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 25,
+          "drafted": 49,
+          "accepted": 26,
+          "scored_positions": 74,
+          "length": 52,
+          "k_histogram": {
+            "2": 25
+          },
+          "output_hash": "33ee272e6216186bb3eaa3d648a4d01a2c216275528a8fa7c14d39cdc90c0fbb"
+        },
+        "fixed4": {
+          "rounds": 18,
+          "drafted": 71,
+          "accepted": 33,
+          "scored_positions": 89,
+          "length": 52,
+          "k_histogram": {
+            "4": 18
+          },
+          "output_hash": "33ee272e6216186bb3eaa3d648a4d01a2c216275528a8fa7c14d39cdc90c0fbb"
+        },
+        "dynamic": {
+          "rounds": 22,
+          "drafted": 53,
+          "accepted": 29,
+          "scored_positions": 75,
+          "length": 52,
+          "k_histogram": {
+            "2": 7,
+            "3": 6,
+            "4": 4,
+            "1": 5
+          },
+          "output_hash": "33ee272e6216186bb3eaa3d648a4d01a2c216275528a8fa7c14d39cdc90c0fbb"
+        },
+        "off": {
+          "rounds": 51,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 51,
+          "length": 52,
+          "k_histogram": {
+            "0": 51
+          },
+          "output_hash": "33ee272e6216186bb3eaa3d648a4d01a2c216275528a8fa7c14d39cdc90c0fbb"
+        }
+      }
+    },
+    {
+      "id": "heldout-039",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-040",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 26,
+          "drafted": 49,
+          "accepted": 24,
+          "scored_positions": 75,
+          "length": 51,
+          "k_histogram": {
+            "2": 9,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "fd20ce5be0c59e6e0b8ee4e6d6fe21477ba5eee1a2d79c6f373447085ec3d8bb"
+        },
+        "off": {
+          "rounds": 50,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 50,
+          "length": 51,
+          "k_histogram": {
+            "0": 50
+          },
+          "output_hash": "fd20ce5be0c59e6e0b8ee4e6d6fe21477ba5eee1a2d79c6f373447085ec3d8bb"
+        },
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 22,
+          "scored_positions": 82,
+          "length": 51,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "fd20ce5be0c59e6e0b8ee4e6d6fe21477ba5eee1a2d79c6f373447085ec3d8bb"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 80,
+          "accepted": 27,
+          "scored_positions": 103,
+          "length": 51,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "fd20ce5be0c59e6e0b8ee4e6d6fe21477ba5eee1a2d79c6f373447085ec3d8bb"
+        }
+      }
+    },
+    {
+      "id": "heldout-042",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-043",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 24,
+          "scored_positions": 82,
+          "length": 53,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "cd7e88ebc69f652c374091ee39dabfe718d8bfd0708def725f0605f61b55953c"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 82,
+          "accepted": 29,
+          "scored_positions": 105,
+          "length": 53,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "cd7e88ebc69f652c374091ee39dabfe718d8bfd0708def725f0605f61b55953c"
+        },
+        "dynamic": {
+          "rounds": 27,
+          "drafted": 51,
+          "accepted": 25,
+          "scored_positions": 78,
+          "length": 53,
+          "k_histogram": {
+            "2": 10,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "cd7e88ebc69f652c374091ee39dabfe718d8bfd0708def725f0605f61b55953c"
+        },
+        "off": {
+          "rounds": 52,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 52,
+          "length": 53,
+          "k_histogram": {
+            "0": 52
+          },
+          "output_hash": "cd7e88ebc69f652c374091ee39dabfe718d8bfd0708def725f0605f61b55953c"
+        }
+      }
+    },
+    {
+      "id": "heldout-045",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-046",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 31,
+          "drafted": 61,
+          "accepted": 28,
+          "scored_positions": 92,
+          "length": 60,
+          "k_histogram": {
+            "2": 12,
+            "3": 9,
+            "4": 2,
+            "1": 8
+          },
+          "output_hash": "02daaf680cc876912d256fbf45cb35b2a53102d41937975b303c00b90c2e1d2d"
+        },
+        "off": {
+          "rounds": 59,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 59,
+          "length": 60,
+          "k_histogram": {
+            "0": 59
+          },
+          "output_hash": "02daaf680cc876912d256fbf45cb35b2a53102d41937975b303c00b90c2e1d2d"
+        },
+        "fixed2": {
+          "rounds": 32,
+          "drafted": 61,
+          "accepted": 27,
+          "scored_positions": 93,
+          "length": 60,
+          "k_histogram": {
+            "2": 32
+          },
+          "output_hash": "02daaf680cc876912d256fbf45cb35b2a53102d41937975b303c00b90c2e1d2d"
+        },
+        "fixed4": {
+          "rounds": 27,
+          "drafted": 94,
+          "accepted": 32,
+          "scored_positions": 121,
+          "length": 60,
+          "k_histogram": {
+            "4": 27
+          },
+          "output_hash": "02daaf680cc876912d256fbf45cb35b2a53102d41937975b303c00b90c2e1d2d"
+        }
+      }
+    },
+    {
+      "id": "heldout-048",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "d8467b0be1df579b223d8f2aa440f867619fcaf46b95dda7889dd734480a0a5e"
+        },
+        "fixed2": {
+          "rounds": 9,
+          "drafted": 16,
+          "accepted": 9,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "2": 9
+          },
+          "output_hash": "d8467b0be1df579b223d8f2aa440f867619fcaf46b95dda7889dd734480a0a5e"
+        },
+        "fixed4": {
+          "rounds": 8,
+          "drafted": 24,
+          "accepted": 10,
+          "scored_positions": 32,
+          "length": 19,
+          "k_histogram": {
+            "4": 8
+          },
+          "output_hash": "d8467b0be1df579b223d8f2aa440f867619fcaf46b95dda7889dd734480a0a5e"
+        },
+        "dynamic": {
+          "rounds": 9,
+          "drafted": 18,
+          "accepted": 9,
+          "scored_positions": 27,
+          "length": 19,
+          "k_histogram": {
+            "2": 5,
+            "3": 3,
+            "1": 1
+          },
+          "output_hash": "d8467b0be1df579b223d8f2aa440f867619fcaf46b95dda7889dd734480a0a5e"
+        }
+      }
+    },
+    {
+      "id": "heldout-049",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 22,
+          "scored_positions": 82,
+          "length": 51,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "4f6af666b4d6befef405b024cda7674fbbd0451a5e162b164656c8876652de67"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 80,
+          "accepted": 27,
+          "scored_positions": 103,
+          "length": 51,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "4f6af666b4d6befef405b024cda7674fbbd0451a5e162b164656c8876652de67"
+        },
+        "dynamic": {
+          "rounds": 26,
+          "drafted": 49,
+          "accepted": 24,
+          "scored_positions": 75,
+          "length": 51,
+          "k_histogram": {
+            "2": 9,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "4f6af666b4d6befef405b024cda7674fbbd0451a5e162b164656c8876652de67"
+        },
+        "off": {
+          "rounds": 50,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 50,
+          "length": 51,
+          "k_histogram": {
+            "0": 50
+          },
+          "output_hash": "4f6af666b4d6befef405b024cda7674fbbd0451a5e162b164656c8876652de67"
+        }
+      }
+    },
+    {
+      "id": "heldout-051",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-052",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 27,
+          "drafted": 51,
+          "accepted": 25,
+          "scored_positions": 78,
+          "length": 53,
+          "k_histogram": {
+            "2": 10,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "cd7e88ebc69f652c374091ee39dabfe718d8bfd0708def725f0605f61b55953c"
+        },
+        "off": {
+          "rounds": 52,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 52,
+          "length": 53,
+          "k_histogram": {
+            "0": 52
+          },
+          "output_hash": "cd7e88ebc69f652c374091ee39dabfe718d8bfd0708def725f0605f61b55953c"
+        },
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 24,
+          "scored_positions": 82,
+          "length": 53,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "cd7e88ebc69f652c374091ee39dabfe718d8bfd0708def725f0605f61b55953c"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 82,
+          "accepted": 29,
+          "scored_positions": 105,
+          "length": 53,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "cd7e88ebc69f652c374091ee39dabfe718d8bfd0708def725f0605f61b55953c"
+        }
+      }
+    },
+    {
+      "id": "heldout-054",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 18,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 18,
+          "length": 19,
+          "k_histogram": {
+            "0": 18
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed2": {
+          "rounds": 7,
+          "drafted": 12,
+          "accepted": 11,
+          "scored_positions": 19,
+          "length": 19,
+          "k_histogram": {
+            "2": 7
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "fixed4": {
+          "rounds": 6,
+          "drafted": 19,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 19,
+          "k_histogram": {
+            "4": 6
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        },
+        "dynamic": {
+          "rounds": 6,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 22,
+          "length": 19,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 2
+          },
+          "output_hash": "c95c26e9b35d7cb6268af02cdb085944d4e5c6097fd96ef6b43601d30be304c4"
+        }
+      }
+    },
+    {
+      "id": "heldout-055",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 29,
+          "drafted": 56,
+          "accepted": 27,
+          "scored_positions": 85,
+          "length": 57,
+          "k_histogram": {
+            "2": 29
+          },
+          "output_hash": "aa8a3df32f85d0a4aacb399e5f2869707f984fbbf57bb7b5e9f803f8a0fb3ca8"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 84,
+          "accepted": 33,
+          "scored_positions": 107,
+          "length": 57,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "aa8a3df32f85d0a4aacb399e5f2869707f984fbbf57bb7b5e9f803f8a0fb3ca8"
+        },
+        "dynamic": {
+          "rounds": 28,
+          "drafted": 55,
+          "accepted": 28,
+          "scored_positions": 83,
+          "length": 57,
+          "k_histogram": {
+            "2": 11,
+            "3": 7,
+            "4": 2,
+            "1": 8
+          },
+          "output_hash": "aa8a3df32f85d0a4aacb399e5f2869707f984fbbf57bb7b5e9f803f8a0fb3ca8"
+        },
+        "off": {
+          "rounds": 56,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 56,
+          "length": 57,
+          "k_histogram": {
+            "0": 56
+          },
+          "output_hash": "aa8a3df32f85d0a4aacb399e5f2869707f984fbbf57bb7b5e9f803f8a0fb3ca8"
+        }
+      }
+    },
+    {
+      "id": "heldout-057",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 12,
+          "drafted": 39,
+          "accepted": 24,
+          "scored_positions": 51,
+          "length": 37,
+          "k_histogram": {
+            "4": 12
+          },
+          "output_hash": "131db200a77696dc8dda4ab0e3014bfa835db77eaac9c82f6ddc6413113023fb"
+        },
+        "dynamic": {
+          "rounds": 13,
+          "drafted": 33,
+          "accepted": 23,
+          "scored_positions": 46,
+          "length": 37,
+          "k_histogram": {
+            "2": 4,
+            "3": 4,
+            "1": 1,
+            "4": 4
+          },
+          "output_hash": "131db200a77696dc8dda4ab0e3014bfa835db77eaac9c82f6ddc6413113023fb"
+        },
+        "off": {
+          "rounds": 36,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 36,
+          "length": 37,
+          "k_histogram": {
+            "0": 36
+          },
+          "output_hash": "131db200a77696dc8dda4ab0e3014bfa835db77eaac9c82f6ddc6413113023fb"
+        },
+        "fixed2": {
+          "rounds": 14,
+          "drafted": 26,
+          "accepted": 22,
+          "scored_positions": 40,
+          "length": 37,
+          "k_histogram": {
+            "2": 14
+          },
+          "output_hash": "131db200a77696dc8dda4ab0e3014bfa835db77eaac9c82f6ddc6413113023fb"
+        }
+      }
+    },
+    {
+      "id": "heldout-058",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 21,
+          "drafted": 50,
+          "accepted": 26,
+          "scored_positions": 71,
+          "length": 48,
+          "k_histogram": {
+            "2": 7,
+            "3": 7,
+            "1": 4,
+            "4": 3
+          },
+          "output_hash": "d2aa479491dd92cfdf3a0ed3ff347ee829519313cf54a90eb2e2dfb1a9ce718b"
+        },
+        "off": {
+          "rounds": 47,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 47,
+          "length": 48,
+          "k_histogram": {
+            "0": 47
+          },
+          "output_hash": "d2aa479491dd92cfdf3a0ed3ff347ee829519313cf54a90eb2e2dfb1a9ce718b"
+        },
+        "fixed2": {
+          "rounds": 24,
+          "drafted": 47,
+          "accepted": 23,
+          "scored_positions": 71,
+          "length": 48,
+          "k_histogram": {
+            "2": 24
+          },
+          "output_hash": "d2aa479491dd92cfdf3a0ed3ff347ee829519313cf54a90eb2e2dfb1a9ce718b"
+        },
+        "fixed4": {
+          "rounds": 18,
+          "drafted": 67,
+          "accepted": 29,
+          "scored_positions": 85,
+          "length": 48,
+          "k_histogram": {
+            "4": 18
+          },
+          "output_hash": "d2aa479491dd92cfdf3a0ed3ff347ee829519313cf54a90eb2e2dfb1a9ce718b"
+        }
+      }
+    },
+    {
+      "id": "heldout-060",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 37,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 37,
+          "length": 38,
+          "k_histogram": {
+            "0": 37
+          },
+          "output_hash": "d72551e512f3972e520eb23843df7bf3564cf090ec2e15819825165565cb725b"
+        },
+        "fixed2": {
+          "rounds": 14,
+          "drafted": 25,
+          "accepted": 23,
+          "scored_positions": 39,
+          "length": 38,
+          "k_histogram": {
+            "2": 14
+          },
+          "output_hash": "d72551e512f3972e520eb23843df7bf3564cf090ec2e15819825165565cb725b"
+        },
+        "fixed4": {
+          "rounds": 10,
+          "drafted": 34,
+          "accepted": 27,
+          "scored_positions": 44,
+          "length": 38,
+          "k_histogram": {
+            "4": 10
+          },
+          "output_hash": "d72551e512f3972e520eb23843df7bf3564cf090ec2e15819825165565cb725b"
+        },
+        "dynamic": {
+          "rounds": 10,
+          "drafted": 31,
+          "accepted": 27,
+          "scored_positions": 41,
+          "length": 38,
+          "k_histogram": {
+            "2": 1,
+            "3": 2,
+            "4": 7
+          },
+          "output_hash": "d72551e512f3972e520eb23843df7bf3564cf090ec2e15819825165565cb725b"
+        }
+      }
+    },
+    {
+      "id": "heldout-061",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 30,
+          "drafted": 59,
+          "accepted": 34,
+          "scored_positions": 89,
+          "length": 65,
+          "k_histogram": {
+            "2": 30
+          },
+          "output_hash": "3695af1831d26f911e8895044cf6cc6d4caa93d91f440c46dd6ff79737274902"
+        },
+        "fixed4": {
+          "rounds": 21,
+          "drafted": 81,
+          "accepted": 43,
+          "scored_positions": 102,
+          "length": 65,
+          "k_histogram": {
+            "4": 21
+          },
+          "output_hash": "3695af1831d26f911e8895044cf6cc6d4caa93d91f440c46dd6ff79737274902"
+        },
+        "dynamic": {
+          "rounds": 24,
+          "drafted": 63,
+          "accepted": 40,
+          "scored_positions": 87,
+          "length": 65,
+          "k_histogram": {
+            "2": 6,
+            "3": 6,
+            "4": 7,
+            "1": 5
+          },
+          "output_hash": "3695af1831d26f911e8895044cf6cc6d4caa93d91f440c46dd6ff79737274902"
+        },
+        "off": {
+          "rounds": 64,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 64,
+          "length": 65,
+          "k_histogram": {
+            "0": 64
+          },
+          "output_hash": "3695af1831d26f911e8895044cf6cc6d4caa93d91f440c46dd6ff79737274902"
+        }
+      }
+    },
+    {
+      "id": "heldout-063",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 10,
+          "drafted": 36,
+          "accepted": 29,
+          "scored_positions": 46,
+          "length": 40,
+          "k_histogram": {
+            "4": 10
+          },
+          "output_hash": "40c55e9561ea081ab2f1bd6da8ff8b01af320525529267260a00fce534633c7f"
+        },
+        "dynamic": {
+          "rounds": 10,
+          "drafted": 32,
+          "accepted": 29,
+          "scored_positions": 42,
+          "length": 40,
+          "k_histogram": {
+            "2": 1,
+            "3": 2,
+            "4": 7
+          },
+          "output_hash": "40c55e9561ea081ab2f1bd6da8ff8b01af320525529267260a00fce534633c7f"
+        },
+        "off": {
+          "rounds": 39,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 39,
+          "length": 40,
+          "k_histogram": {
+            "0": 39
+          },
+          "output_hash": "40c55e9561ea081ab2f1bd6da8ff8b01af320525529267260a00fce534633c7f"
+        },
+        "fixed2": {
+          "rounds": 14,
+          "drafted": 26,
+          "accepted": 25,
+          "scored_positions": 40,
+          "length": 40,
+          "k_histogram": {
+            "2": 14
+          },
+          "output_hash": "40c55e9561ea081ab2f1bd6da8ff8b01af320525529267260a00fce534633c7f"
+        }
+      }
+    },
+    {
+      "id": "heldout-064",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 27,
+          "drafted": 57,
+          "accepted": 26,
+          "scored_positions": 84,
+          "length": 54,
+          "k_histogram": {
+            "2": 11,
+            "3": 7,
+            "4": 3,
+            "1": 6
+          },
+          "output_hash": "f877b50bdfa69401c472ce3663d9b09a7a2b4657bcaa188128dceedadbf6bae1"
+        },
+        "off": {
+          "rounds": 53,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 53,
+          "length": 54,
+          "k_histogram": {
+            "0": 53
+          },
+          "output_hash": "f877b50bdfa69401c472ce3663d9b09a7a2b4657bcaa188128dceedadbf6bae1"
+        },
+        "fixed2": {
+          "rounds": 30,
+          "drafted": 57,
+          "accepted": 23,
+          "scored_positions": 87,
+          "length": 54,
+          "k_histogram": {
+            "2": 30
+          },
+          "output_hash": "f877b50bdfa69401c472ce3663d9b09a7a2b4657bcaa188128dceedadbf6bae1"
+        },
+        "fixed4": {
+          "rounds": 24,
+          "drafted": 83,
+          "accepted": 29,
+          "scored_positions": 107,
+          "length": 54,
+          "k_histogram": {
+            "4": 24
+          },
+          "output_hash": "f877b50bdfa69401c472ce3663d9b09a7a2b4657bcaa188128dceedadbf6bae1"
+        }
+      }
+    },
+    {
+      "id": "heldout-066",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 21,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 21,
+          "length": 22,
+          "k_histogram": {
+            "0": 21
+          },
+          "output_hash": "7f7571213a93466fe17f5621c96f655f71b06a106b83c5e5f72386228754388f"
+        },
+        "fixed2": {
+          "rounds": 9,
+          "drafted": 16,
+          "accepted": 12,
+          "scored_positions": 25,
+          "length": 22,
+          "k_histogram": {
+            "2": 9
+          },
+          "output_hash": "7f7571213a93466fe17f5621c96f655f71b06a106b83c5e5f72386228754388f"
+        },
+        "fixed4": {
+          "rounds": 9,
+          "drafted": 27,
+          "accepted": 12,
+          "scored_positions": 36,
+          "length": 22,
+          "k_histogram": {
+            "4": 9
+          },
+          "output_hash": "7f7571213a93466fe17f5621c96f655f71b06a106b83c5e5f72386228754388f"
+        },
+        "dynamic": {
+          "rounds": 10,
+          "drafted": 21,
+          "accepted": 11,
+          "scored_positions": 31,
+          "length": 22,
+          "k_histogram": {
+            "2": 4,
+            "3": 5,
+            "1": 1
+          },
+          "output_hash": "7f7571213a93466fe17f5621c96f655f71b06a106b83c5e5f72386228754388f"
+        }
+      }
+    },
+    {
+      "id": "heldout-067",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 24,
+          "drafted": 47,
+          "accepted": 24,
+          "scored_positions": 71,
+          "length": 49,
+          "k_histogram": {
+            "2": 24
+          },
+          "output_hash": "73f54caa939ce8533efbad94fd6af0249c646a2ccb32ec92caecfc62520b285c"
+        },
+        "fixed4": {
+          "rounds": 18,
+          "drafted": 68,
+          "accepted": 30,
+          "scored_positions": 86,
+          "length": 49,
+          "k_histogram": {
+            "4": 18
+          },
+          "output_hash": "73f54caa939ce8533efbad94fd6af0249c646a2ccb32ec92caecfc62520b285c"
+        },
+        "dynamic": {
+          "rounds": 21,
+          "drafted": 50,
+          "accepted": 27,
+          "scored_positions": 71,
+          "length": 49,
+          "k_histogram": {
+            "2": 7,
+            "3": 7,
+            "1": 4,
+            "4": 3
+          },
+          "output_hash": "73f54caa939ce8533efbad94fd6af0249c646a2ccb32ec92caecfc62520b285c"
+        },
+        "off": {
+          "rounds": 48,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 48,
+          "length": 49,
+          "k_histogram": {
+            "0": 48
+          },
+          "output_hash": "73f54caa939ce8533efbad94fd6af0249c646a2ccb32ec92caecfc62520b285c"
+        }
+      }
+    },
+    {
+      "id": "heldout-069",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 9,
+          "drafted": 32,
+          "accepted": 26,
+          "scored_positions": 41,
+          "length": 36,
+          "k_histogram": {
+            "4": 9
+          },
+          "output_hash": "27967374dec48abe0203e7579915875d0a2d2ef7ff25bfa3411f8377bf8b2e8c"
+        },
+        "dynamic": {
+          "rounds": 10,
+          "drafted": 29,
+          "accepted": 25,
+          "scored_positions": 39,
+          "length": 36,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 6
+          },
+          "output_hash": "27967374dec48abe0203e7579915875d0a2d2ef7ff25bfa3411f8377bf8b2e8c"
+        },
+        "off": {
+          "rounds": 35,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 35,
+          "length": 36,
+          "k_histogram": {
+            "0": 35
+          },
+          "output_hash": "27967374dec48abe0203e7579915875d0a2d2ef7ff25bfa3411f8377bf8b2e8c"
+        },
+        "fixed2": {
+          "rounds": 13,
+          "drafted": 24,
+          "accepted": 22,
+          "scored_positions": 37,
+          "length": 36,
+          "k_histogram": {
+            "2": 13
+          },
+          "output_hash": "27967374dec48abe0203e7579915875d0a2d2ef7ff25bfa3411f8377bf8b2e8c"
+        }
+      }
+    },
+    {
+      "id": "heldout-070",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 27,
+          "drafted": 55,
+          "accepted": 24,
+          "scored_positions": 82,
+          "length": 52,
+          "k_histogram": {
+            "2": 9,
+            "3": 7,
+            "4": 3,
+            "1": 8
+          },
+          "output_hash": "00c0740fa9f6233f2b4b3dfe6f72bdbb850796893def48eea9608d450ce775f9"
+        },
+        "off": {
+          "rounds": 51,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 51,
+          "length": 52,
+          "k_histogram": {
+            "0": 51
+          },
+          "output_hash": "00c0740fa9f6233f2b4b3dfe6f72bdbb850796893def48eea9608d450ce775f9"
+        },
+        "fixed2": {
+          "rounds": 30,
+          "drafted": 57,
+          "accepted": 21,
+          "scored_positions": 87,
+          "length": 52,
+          "k_histogram": {
+            "2": 30
+          },
+          "output_hash": "00c0740fa9f6233f2b4b3dfe6f72bdbb850796893def48eea9608d450ce775f9"
+        },
+        "fixed4": {
+          "rounds": 24,
+          "drafted": 81,
+          "accepted": 27,
+          "scored_positions": 105,
+          "length": 52,
+          "k_histogram": {
+            "4": 24
+          },
+          "output_hash": "00c0740fa9f6233f2b4b3dfe6f72bdbb850796893def48eea9608d450ce775f9"
+        }
+      }
+    },
+    {
+      "id": "heldout-072",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 38,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 38,
+          "length": 39,
+          "k_histogram": {
+            "0": 38
+          },
+          "output_hash": "1f36c56b378c7bfdbc38d58d1a55a1d10064a1df783a83eb8a450c9f2f98f7e2"
+        },
+        "fixed2": {
+          "rounds": 14,
+          "drafted": 26,
+          "accepted": 24,
+          "scored_positions": 40,
+          "length": 39,
+          "k_histogram": {
+            "2": 14
+          },
+          "output_hash": "1f36c56b378c7bfdbc38d58d1a55a1d10064a1df783a83eb8a450c9f2f98f7e2"
+        },
+        "fixed4": {
+          "rounds": 10,
+          "drafted": 35,
+          "accepted": 28,
+          "scored_positions": 45,
+          "length": 39,
+          "k_histogram": {
+            "4": 10
+          },
+          "output_hash": "1f36c56b378c7bfdbc38d58d1a55a1d10064a1df783a83eb8a450c9f2f98f7e2"
+        },
+        "dynamic": {
+          "rounds": 10,
+          "drafted": 32,
+          "accepted": 28,
+          "scored_positions": 42,
+          "length": 39,
+          "k_histogram": {
+            "2": 1,
+            "3": 2,
+            "4": 7
+          },
+          "output_hash": "1f36c56b378c7bfdbc38d58d1a55a1d10064a1df783a83eb8a450c9f2f98f7e2"
+        }
+      }
+    },
+    {
+      "id": "heldout-073",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 29,
+          "drafted": 57,
+          "accepted": 22,
+          "scored_positions": 86,
+          "length": 52,
+          "k_histogram": {
+            "2": 29
+          },
+          "output_hash": "d98190f3111ae8e0ab53efe55fef7e2945b66dad5f239a9afa75ba2df5bfb4c2"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 83,
+          "accepted": 28,
+          "scored_positions": 106,
+          "length": 52,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "d98190f3111ae8e0ab53efe55fef7e2945b66dad5f239a9afa75ba2df5bfb4c2"
+        },
+        "dynamic": {
+          "rounds": 26,
+          "drafted": 51,
+          "accepted": 25,
+          "scored_positions": 77,
+          "length": 52,
+          "k_histogram": {
+            "2": 9,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "d98190f3111ae8e0ab53efe55fef7e2945b66dad5f239a9afa75ba2df5bfb4c2"
+        },
+        "off": {
+          "rounds": 51,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 51,
+          "length": 52,
+          "k_histogram": {
+            "0": 51
+          },
+          "output_hash": "d98190f3111ae8e0ab53efe55fef7e2945b66dad5f239a9afa75ba2df5bfb4c2"
+        }
+      }
+    },
+    {
+      "id": "heldout-075",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 10,
+          "drafted": 35,
+          "accepted": 28,
+          "scored_positions": 45,
+          "length": 39,
+          "k_histogram": {
+            "4": 10
+          },
+          "output_hash": "fe1b18b51587a83149571bf4b55543d98b93044d27318d240bcd99c602e50556"
+        },
+        "dynamic": {
+          "rounds": 10,
+          "drafted": 32,
+          "accepted": 28,
+          "scored_positions": 42,
+          "length": 39,
+          "k_histogram": {
+            "2": 1,
+            "3": 2,
+            "4": 7
+          },
+          "output_hash": "fe1b18b51587a83149571bf4b55543d98b93044d27318d240bcd99c602e50556"
+        },
+        "off": {
+          "rounds": 38,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 38,
+          "length": 39,
+          "k_histogram": {
+            "0": 38
+          },
+          "output_hash": "fe1b18b51587a83149571bf4b55543d98b93044d27318d240bcd99c602e50556"
+        },
+        "fixed2": {
+          "rounds": 14,
+          "drafted": 26,
+          "accepted": 24,
+          "scored_positions": 40,
+          "length": 39,
+          "k_histogram": {
+            "2": 14
+          },
+          "output_hash": "fe1b18b51587a83149571bf4b55543d98b93044d27318d240bcd99c602e50556"
+        }
+      }
+    },
+    {
+      "id": "heldout-076",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 21,
+          "drafted": 51,
+          "accepted": 29,
+          "scored_positions": 72,
+          "length": 51,
+          "k_histogram": {
+            "2": 6,
+            "3": 6,
+            "4": 4,
+            "1": 5
+          },
+          "output_hash": "83793d7a31ec7509ec3db3beef12afa205f39222b960e7a227fc50257b2b1da2"
+        },
+        "off": {
+          "rounds": 50,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 50,
+          "length": 51,
+          "k_histogram": {
+            "0": 50
+          },
+          "output_hash": "83793d7a31ec7509ec3db3beef12afa205f39222b960e7a227fc50257b2b1da2"
+        },
+        "fixed2": {
+          "rounds": 26,
+          "drafted": 51,
+          "accepted": 24,
+          "scored_positions": 77,
+          "length": 51,
+          "k_histogram": {
+            "2": 26
+          },
+          "output_hash": "83793d7a31ec7509ec3db3beef12afa205f39222b960e7a227fc50257b2b1da2"
+        },
+        "fixed4": {
+          "rounds": 18,
+          "drafted": 69,
+          "accepted": 32,
+          "scored_positions": 87,
+          "length": 51,
+          "k_histogram": {
+            "4": 18
+          },
+          "output_hash": "83793d7a31ec7509ec3db3beef12afa205f39222b960e7a227fc50257b2b1da2"
+        }
+      }
+    },
+    {
+      "id": "heldout-078",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 49,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 49,
+          "length": 50,
+          "k_histogram": {
+            "0": 49
+          },
+          "output_hash": "ae6c6266ba21665e058a58f99815b2ecd8afb36b0abc8191124abcfdbf427b7a"
+        },
+        "fixed2": {
+          "rounds": 18,
+          "drafted": 33,
+          "accepted": 31,
+          "scored_positions": 51,
+          "length": 50,
+          "k_histogram": {
+            "2": 18
+          },
+          "output_hash": "ae6c6266ba21665e058a58f99815b2ecd8afb36b0abc8191124abcfdbf427b7a"
+        },
+        "fixed4": {
+          "rounds": 12,
+          "drafted": 44,
+          "accepted": 37,
+          "scored_positions": 56,
+          "length": 50,
+          "k_histogram": {
+            "4": 12
+          },
+          "output_hash": "ae6c6266ba21665e058a58f99815b2ecd8afb36b0abc8191124abcfdbf427b7a"
+        },
+        "dynamic": {
+          "rounds": 12,
+          "drafted": 40,
+          "accepted": 37,
+          "scored_positions": 52,
+          "length": 50,
+          "k_histogram": {
+            "2": 1,
+            "3": 2,
+            "4": 9
+          },
+          "output_hash": "ae6c6266ba21665e058a58f99815b2ecd8afb36b0abc8191124abcfdbf427b7a"
+        }
+      }
+    },
+    {
+      "id": "heldout-079",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 26,
+          "drafted": 51,
+          "accepted": 24,
+          "scored_positions": 77,
+          "length": 51,
+          "k_histogram": {
+            "2": 26
+          },
+          "output_hash": "170017f46d61ea68deddba08174bd0e725ebc5eb738a4a018c55a440df82c051"
+        },
+        "fixed4": {
+          "rounds": 20,
+          "drafted": 76,
+          "accepted": 30,
+          "scored_positions": 96,
+          "length": 51,
+          "k_histogram": {
+            "4": 20
+          },
+          "output_hash": "170017f46d61ea68deddba08174bd0e725ebc5eb738a4a018c55a440df82c051"
+        },
+        "dynamic": {
+          "rounds": 24,
+          "drafted": 50,
+          "accepted": 26,
+          "scored_positions": 74,
+          "length": 51,
+          "k_histogram": {
+            "2": 10,
+            "3": 6,
+            "4": 2,
+            "1": 6
+          },
+          "output_hash": "170017f46d61ea68deddba08174bd0e725ebc5eb738a4a018c55a440df82c051"
+        },
+        "off": {
+          "rounds": 50,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 50,
+          "length": 51,
+          "k_histogram": {
+            "0": 50
+          },
+          "output_hash": "170017f46d61ea68deddba08174bd0e725ebc5eb738a4a018c55a440df82c051"
+        }
+      }
+    },
+    {
+      "id": "heldout-081",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 8,
+          "drafted": 26,
+          "accepted": 12,
+          "scored_positions": 34,
+          "length": 21,
+          "k_histogram": {
+            "4": 8
+          },
+          "output_hash": "1523c2a2b2ca5e4833baba391011869054da394e5d5d99cc306afb73b838c7d7"
+        },
+        "dynamic": {
+          "rounds": 10,
+          "drafted": 20,
+          "accepted": 10,
+          "scored_positions": 30,
+          "length": 21,
+          "k_histogram": {
+            "2": 4,
+            "3": 5,
+            "1": 1
+          },
+          "output_hash": "1523c2a2b2ca5e4833baba391011869054da394e5d5d99cc306afb73b838c7d7"
+        },
+        "off": {
+          "rounds": 20,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 20,
+          "length": 21,
+          "k_histogram": {
+            "0": 20
+          },
+          "output_hash": "1523c2a2b2ca5e4833baba391011869054da394e5d5d99cc306afb73b838c7d7"
+        },
+        "fixed2": {
+          "rounds": 9,
+          "drafted": 16,
+          "accepted": 11,
+          "scored_positions": 25,
+          "length": 21,
+          "k_histogram": {
+            "2": 9
+          },
+          "output_hash": "1523c2a2b2ca5e4833baba391011869054da394e5d5d99cc306afb73b838c7d7"
+        }
+      }
+    },
+    {
+      "id": "heldout-082",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 27,
+          "drafted": 51,
+          "accepted": 25,
+          "scored_positions": 78,
+          "length": 53,
+          "k_histogram": {
+            "2": 10,
+            "3": 6,
+            "4": 2,
+            "1": 9
+          },
+          "output_hash": "331811b40879c6a3d5af7555a2fb09b2ebc540e0f0482530ee887af67090873e"
+        },
+        "off": {
+          "rounds": 52,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 52,
+          "length": 53,
+          "k_histogram": {
+            "0": 52
+          },
+          "output_hash": "331811b40879c6a3d5af7555a2fb09b2ebc540e0f0482530ee887af67090873e"
+        },
+        "fixed2": {
+          "rounds": 28,
+          "drafted": 54,
+          "accepted": 24,
+          "scored_positions": 82,
+          "length": 53,
+          "k_histogram": {
+            "2": 28
+          },
+          "output_hash": "331811b40879c6a3d5af7555a2fb09b2ebc540e0f0482530ee887af67090873e"
+        },
+        "fixed4": {
+          "rounds": 23,
+          "drafted": 82,
+          "accepted": 29,
+          "scored_positions": 105,
+          "length": 53,
+          "k_histogram": {
+            "4": 23
+          },
+          "output_hash": "331811b40879c6a3d5af7555a2fb09b2ebc540e0f0482530ee887af67090873e"
+        }
+      }
+    },
+    {
+      "id": "heldout-084",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "off": {
+          "rounds": 40,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 40,
+          "length": 41,
+          "k_histogram": {
+            "0": 40
+          },
+          "output_hash": "f6359a6be0c67665bdcc1b47f873c15d701a65e97b0c0c00cc47ca5d8087979a"
+        },
+        "fixed2": {
+          "rounds": 15,
+          "drafted": 27,
+          "accepted": 25,
+          "scored_positions": 42,
+          "length": 41,
+          "k_histogram": {
+            "2": 15
+          },
+          "output_hash": "f6359a6be0c67665bdcc1b47f873c15d701a65e97b0c0c00cc47ca5d8087979a"
+        },
+        "fixed4": {
+          "rounds": 10,
+          "drafted": 36,
+          "accepted": 30,
+          "scored_positions": 46,
+          "length": 41,
+          "k_histogram": {
+            "4": 10
+          },
+          "output_hash": "f6359a6be0c67665bdcc1b47f873c15d701a65e97b0c0c00cc47ca5d8087979a"
+        },
+        "dynamic": {
+          "rounds": 11,
+          "drafted": 33,
+          "accepted": 29,
+          "scored_positions": 44,
+          "length": 41,
+          "k_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 7
+          },
+          "output_hash": "f6359a6be0c67665bdcc1b47f873c15d701a65e97b0c0c00cc47ca5d8087979a"
+        }
+      }
+    },
+    {
+      "id": "heldout-085",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "fixed2": {
+          "rounds": 37,
+          "drafted": 71,
+          "accepted": 26,
+          "scored_positions": 108,
+          "length": 64,
+          "k_histogram": {
+            "2": 37
+          },
+          "output_hash": "7c1585c6268dc6e37b79a7ea7e7e40ea0c719aff83b700d43bec8a24d821b8bd"
+        },
+        "fixed4": {
+          "rounds": 30,
+          "drafted": 104,
+          "accepted": 33,
+          "scored_positions": 134,
+          "length": 64,
+          "k_histogram": {
+            "4": 30
+          },
+          "output_hash": "7c1585c6268dc6e37b79a7ea7e7e40ea0c719aff83b700d43bec8a24d821b8bd"
+        },
+        "dynamic": {
+          "rounds": 33,
+          "drafted": 69,
+          "accepted": 30,
+          "scored_positions": 102,
+          "length": 64,
+          "k_histogram": {
+            "2": 12,
+            "3": 8,
+            "4": 4,
+            "1": 9
+          },
+          "output_hash": "7c1585c6268dc6e37b79a7ea7e7e40ea0c719aff83b700d43bec8a24d821b8bd"
+        },
+        "off": {
+          "rounds": 63,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 63,
+          "length": 64,
+          "k_histogram": {
+            "0": 63
+          },
+          "output_hash": "7c1585c6268dc6e37b79a7ea7e7e40ea0c719aff83b700d43bec8a24d821b8bd"
+        }
+      }
+    },
+    {
+      "id": "heldout-087",
+      "operation": "extract_intent",
+      "output_equal": true,
+      "policies": {
+        "fixed4": {
+          "rounds": 9,
+          "drafted": 29,
+          "accepted": 14,
+          "scored_positions": 38,
+          "length": 24,
+          "k_histogram": {
+            "4": 9
+          },
+          "output_hash": "5f3f30e79ce26e6fe341902a4245faa3f9eb9423e2e6e2fb38831bb7e8c1b424"
+        },
+        "dynamic": {
+          "rounds": 11,
+          "drafted": 22,
+          "accepted": 12,
+          "scored_positions": 33,
+          "length": 24,
+          "k_histogram": {
+            "2": 4,
+            "3": 5,
+            "1": 1,
+            "4": 1
+          },
+          "output_hash": "5f3f30e79ce26e6fe341902a4245faa3f9eb9423e2e6e2fb38831bb7e8c1b424"
+        },
+        "off": {
+          "rounds": 23,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 23,
+          "length": 24,
+          "k_histogram": {
+            "0": 23
+          },
+          "output_hash": "5f3f30e79ce26e6fe341902a4245faa3f9eb9423e2e6e2fb38831bb7e8c1b424"
+        },
+        "fixed2": {
+          "rounds": 10,
+          "drafted": 18,
+          "accepted": 13,
+          "scored_positions": 28,
+          "length": 24,
+          "k_histogram": {
+            "2": 10
+          },
+          "output_hash": "5f3f30e79ce26e6fe341902a4245faa3f9eb9423e2e6e2fb38831bb7e8c1b424"
+        }
+      }
+    },
+    {
+      "id": "heldout-088",
+      "operation": "extract_slots",
+      "output_equal": true,
+      "policies": {
+        "dynamic": {
+          "rounds": 25,
+          "drafted": 50,
+          "accepted": 26,
+          "scored_positions": 75,
+          "length": 52,
+          "k_histogram": {
+            "2": 11,
+            "3": 6,
+            "4": 2,
+            "1": 6
+          },
+          "output_hash": "d97c078f818c3d05fbce7288a6062425a856c879dba01311033fd9834eaac4a7"
+        },
+        "off": {
+          "rounds": 51,
+          "drafted": 0,
+          "accepted": 0,
+          "scored_positions": 51,
+          "length": 52,
+          "k_histogram": {
+            "0": 51
+          },
+          "output_hash": "d97c078f818c3d05fbce7288a6062425a856c879dba01311033fd9834eaac4a7"
+        },
+        "fixed2": {
+          "rounds": 27,
+          "drafted": 52,
+          "accepted": 24,
+          "scored_positions": 79,
+          "length": 52,
+          "k_histogram": {
+            "2": 27
+          },
+          "output_hash": "d97c078f818c3d05fbce7288a6062425a856c879dba01311033fd9834eaac4a7"
+        },
+        "fixed4": {
+          "rounds": 22,
+          "drafted": 79,
+          "accepted": 29,
+          "scored_positions": 101,
+          "length": 52,
+          "k_histogram": {
+            "4": 22
+          },
+          "output_hash": "d97c078f818c3d05fbce7288a6062425a856c879dba01311033fd9834eaac4a7"
+        }
+      }
+    }
+  ]
+}

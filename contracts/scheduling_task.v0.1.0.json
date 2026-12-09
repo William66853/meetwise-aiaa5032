@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Meetwise interpreted task",
+  "type": "object",
+  "required": ["schema_version","task_id","revision","created_at","reference","intent","turn","participants","window","location","constraints","evidence","unresolved_references","missing_fields","unsupported_constraints"],
+  "properties": {
+    "schema_version":{"const":"scheduling_task.v0.1.0"},
+    "task_id":{"type":"string","minLength":1},
+    "revision":{"type":"integer","minimum":1},
+    "created_at":{"type":"string","format":"date-time"},
+    "reference":{"type":"object","required":["reference_date","timezone","week_start"],"properties":{"reference_date":{"type":"string","format":"date"},"timezone":{"const":"Asia/Shanghai"},"week_start":{"const":"Monday"}}},
+    "intent":{"type":"object","required":["name","evidence"],"properties":{"name":{"enum":["create","modify","cancel","query"]},"evidence":{"$ref":"#/$defs/span"}}},
+    "turn":{"type":"object","required":["index","modality"],"properties":{"index":{"type":"integer","minimum":1},"modality":{"const":"text"}}},
+    "participants":{"type":"object","required":["required","optional"],"properties":{"required":{"$ref":"#/$defs/strings"},"optional":{"$ref":"#/$defs/strings"}}},
+    "window":{"type":"object","required":["date","earliest_start","latest_end","duration_min"],"properties":{"date":{"type":["string","null"]},"earliest_start":{"type":["string","null"]},"latest_end":{"type":["string","null"]},"duration_min":{"type":["integer","null"],"minimum":1}}},
+    "location":{"type":"object","required":["capacity_min","equipment","preferred_room"],"properties":{"capacity_min":{"type":["integer","null"]},"equipment":{"$ref":"#/$defs/strings"},"preferred_room":{"type":["string","null"]}}},
+    "constraints":{"type":"object","required":["hard","soft"],"properties":{"hard":{"$ref":"#/$defs/strings"},"soft":{"$ref":"#/$defs/strings"}}},
+    "evidence":{"type":"object","additionalProperties":{"oneOf":[{"$ref":"#/$defs/span"},{"type":"array","items":{"$ref":"#/$defs/span"}}]}},
+    "unresolved_references":{"$ref":"#/$defs/strings"},
+    "missing_fields":{"$ref":"#/$defs/strings"},
+    "unsupported_constraints":{"$ref":"#/$defs/strings"}
+  },
+  "$defs":{
+    "strings":{"type":"array","items":{"type":"string"}},
+    "span":{"type":"object","required":["quote","start","end","turn"],"properties":{"quote":{"type":"string","minLength":1},"start":{"type":"integer","minimum":0},"end":{"type":"integer","minimum":1},"turn":{"type":"integer","minimum":1}}}
+  }
+}

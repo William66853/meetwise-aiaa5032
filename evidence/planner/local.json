@@ -1,0 +1,474 @@
+{
+  "mode": "mock",
+  "media_and_idempotent_commit": {
+    "evidence": {
+      "speech": "Please book a study room for the two evenings before my exam, for two hours each.",
+      "image_text": "HKUST(GZ) / STUDENT PORTAL\n\nFinal examination schedule\n\nAIAA 5032 | 2026-12-11 | 09:00 - 11:00\nCampus teaching building / Room C305",
+      "backend": "calendar-rules"
+    },
+    "slots": [
+      {
+        "day": "2026-12-09",
+        "room": "S203",
+        "start": "2026-12-09T20:00:00+08:00",
+        "end": "2026-12-09T22:00:00+08:00"
+      },
+      {
+        "day": "2026-12-10",
+        "room": "S203",
+        "start": "2026-12-10T19:00:00+08:00",
+        "end": "2026-12-10T21:00:00+08:00"
+      }
+    ],
+    "bookings": 2
+  },
+  "12月8日下午帮我预约四人小组讨论室，要白板，60分钟": [
+    {
+      "day": "2026-12-08",
+      "room": "S201",
+      "start": "2026-12-08T13:00:00+08:00",
+      "end": "2026-12-08T14:00:00+08:00"
+    }
+  ],
+  "12月9日下午预约八人答辩彩排教室，需要投影，90分钟": [
+    {
+      "day": "2026-12-09",
+      "room": "C305",
+      "start": "2026-12-09T13:00:00+08:00",
+      "end": "2026-12-09T14:30:00+08:00"
+    }
+  ],
+  "12月10日上午帮我预约电脑实验室，六人，60分钟": [
+    {
+      "day": "2026-12-10",
+      "room": "Lab 2",
+      "start": "2026-12-10T08:00:00+08:00",
+      "end": "2026-12-10T09:00:00+08:00"
+    }
+  ],
+  "missing_date_and_impossible_capacity": "passed",
+  "race": [
+    "booked",
+    "changed"
+  ],
+  "partial_offer": [
+    {
+      "day": "2026-12-10",
+      "room": "S201",
+      "start": "2026-12-10T18:00:00+08:00",
+      "end": "2026-12-10T19:00:00+08:00"
+    }
+  ],
+  "two_day_rollback": "zero rows from rejected bundle",
+  "flexible_dates": [
+    {
+      "day": "2026-12-07",
+      "room": "S201",
+      "start": "2026-12-07T18:00:00+08:00",
+      "end": "2026-12-07T19:00:00+08:00"
+    },
+    {
+      "day": "2026-12-10",
+      "room": "S201",
+      "start": "2026-12-10T18:00:00+08:00",
+      "end": "2026-12-10T19:00:00+08:00"
+    }
+  ],
+  "diagnosis": {
+    "facts": [
+      "本机运行日历规则。GPU 推理端点尚未启用",
+      "tesseract 可执行",
+      "ffmpeg 可执行",
+      "whisper-cli 可执行"
+    ],
+    "priority": null
+  },
+  "isolated_drill": [
+    {
+      "at": 1796445404.8656309,
+      "operation": "探测",
+      "backend": "local-vllm",
+      "outcome": "TimeoutError",
+      "ms": 0
+    },
+    {
+      "at": 1796445404.865634,
+      "operation": "C · 并发上限 12 → 6",
+      "backend": "local-vllm",
+      "outcome": "adjusted",
+      "ms": 0
+    },
+    {
+      "at": 1796445404.8656409,
+      "operation": "探测",
+      "backend": "local-vllm",
+      "outcome": "TimeoutError",
+      "ms": 0
+    },
+    {
+      "at": 1796445404.865642,
+      "operation": "C · 并发上限 6 → 3",
+      "backend": "local-vllm",
+      "outcome": "adjusted",
+      "ms": 0
+    },
+    {
+      "at": 1796445404.865643,
+      "operation": "C · 连续故障，暂停 15 秒后探测",
+      "backend": "local-vllm",
+      "outcome": "isolated",
+      "ms": 0
+    },
+    {
+      "at": 1796445404.8656461,
+      "operation": "探测",
+      "backend": "local-vllm",
+      "outcome": "circuit_open",
+      "ms": 0
+    },
+    {
+      "at": 1796445404.865651,
+      "operation": "恢复探测",
+      "backend": "local-vllm",
+      "outcome": "ok",
+      "ms": 0
+    },
+    {
+      "at": 1796445404.865652,
+      "operation": "C · 恢复接入",
+      "backend": "local-vllm",
+      "outcome": "ok",
+      "ms": 0
+    }
+  ],
+  "acceptance": "passed",
+  "operations": {
+    "device": {},
+    "limits": {
+      "local-ocr": 2,
+      "local-asr": 2
+    },
+    "peak": 2,
+    "active": 0,
+    "users": 1,
+    "events": [
+      {
+        "at": 1796445404.865657,
+        "operation": "演练 · C · 恢复接入",
+        "backend": "local-vllm",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.8656561,
+        "operation": "演练 · 恢复探测",
+        "backend": "local-vllm",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.8656561,
+        "operation": "演练 · 探测",
+        "backend": "local-vllm",
+        "outcome": "circuit_open",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.8656561,
+        "operation": "演练 · C · 连续故障，暂停 15 秒后探测",
+        "backend": "local-vllm",
+        "outcome": "isolated",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.865655,
+        "operation": "演练 · C · 并发上限 6 → 3",
+        "backend": "local-vllm",
+        "outcome": "adjusted",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.865655,
+        "operation": "演练 · 探测",
+        "backend": "local-vllm",
+        "outcome": "TimeoutError",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.865654,
+        "operation": "演练 · C · 并发上限 12 → 6",
+        "backend": "local-vllm",
+        "outcome": "adjusted",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.865654,
+        "operation": "演练 · 探测",
+        "backend": "local-vllm",
+        "outcome": "TimeoutError",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.865083,
+        "operation": "C · 运行健康检查",
+        "backend": "probe",
+        "outcome": "completed",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.864078,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 1
+      },
+      {
+        "at": 1796445404.86292,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.861588,
+        "operation": "B · 确认并写入课表",
+        "backend": "sqlite",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.860688,
+        "operation": "B · 确认并写入课表",
+        "backend": "sqlite",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.8595,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.859367,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.8583791,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.858115,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.857151,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.856906,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.856204,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.856086,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.855361,
+        "operation": "B · 确认并写入课表",
+        "backend": "sqlite",
+        "outcome": "ok",
+        "ms": 2
+      },
+      {
+        "at": 1796445404.853942,
+        "operation": "B · 确认并写入课表",
+        "backend": "sqlite",
+        "outcome": "ok",
+        "ms": 1
+      },
+      {
+        "at": 1796445404.852158,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.851753,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.8507142,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.8503082,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.849594,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.848926,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.848695,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.848001,
+        "operation": "B · 确认并写入课表",
+        "backend": "sqlite",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.846687,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.846405,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.845568,
+        "operation": "B · 确认并写入课表",
+        "backend": "sqlite",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.84424,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.843822,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.843044,
+        "operation": "B · 确认并写入课表",
+        "backend": "sqlite",
+        "outcome": "ok",
+        "ms": 1
+      },
+      {
+        "at": 1796445404.8416178,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.8412108,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.839635,
+        "operation": "B · 确认并写入课表",
+        "backend": "sqlite",
+        "outcome": "ok",
+        "ms": 0
+      },
+      {
+        "at": 1796445404.838856,
+        "operation": "B · 确认并写入课表",
+        "backend": "sqlite",
+        "outcome": "ok",
+        "ms": 1
+      },
+      {
+        "at": 1796445404.836672,
+        "operation": "B · 联合排程",
+        "backend": "scheduler",
+        "outcome": "ok",
+        "ms": 1
+      },
+      {
+        "at": 1796445404.8361459,
+        "operation": "A · 意图与日历",
+        "backend": "calendar-rules",
+        "outcome": "ok",
+        "ms": 2
+      },
+      {
+        "at": 1796445404.833436,
+        "operation": "A · 转写语音",
+        "backend": "local-asr",
+        "outcome": "ok",
+        "ms": 1135
+      },
+      {
+        "at": 1796445403.697155,
+        "operation": "A · 读取截图",
+        "backend": "local-ocr",
+        "outcome": "ok",
+        "ms": 192
+      }
+    ],
+    "history": [],
+    "circuits": {}
+  }
+}

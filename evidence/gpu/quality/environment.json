@@ -1,0 +1,14 @@
+{
+  "mode": "local",
+  "model": "qwen3-14b-awq",
+  "gpu": "NVIDIA vGPU-32GB, 32760 MiB, 550.120",
+  "code_sha256": "6139076b625f6ff28a5cd58371e034c930c0e21253fb1e940d4d137c91540af2",
+  "python": "3.12.3",
+  "split": "heldout",
+  "n": 90,
+  "data_sha256": "7045d1304ca91e9294dbea38c23b25650c009cf2b1543b1a82adc235ad824c79",
+  "prompts_sha256": "09ee2d3aa4e4be0133cefb93a7a6f925318bf84e27b804481dfefec4be8d044b",
+  "external_cloud": "not configured",
+  "local_workers": 12,
+  "reference_date": "2026-11-30"
+}

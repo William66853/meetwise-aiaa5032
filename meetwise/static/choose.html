@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meetwise · 选择工作台</title><link rel="stylesheet" href="/desktop.css"><script defer src="/desktop.js"></script></head><body>
+<header><a class="brand" href="/">Meetwise<span>●</span></a><nav><a aria-current="page" href="/">规划工作台</a><a href="/monitor">C 监控演示 ↗</a></nav></header>
+<main><small>STUDENT WORKSPACE</small><h1>选择你的规划工作台</h1><p class="lead">两种推理方式都可以查看个人课表、比较空闲教室并确认预约。</p>
+<div class="choices"><section class="card primary"><small>12 月 7 日 · 现场演示</small><h2>DeepSeek 演示版</h2><p>语音交给 DeepSeek ASR，截图和文本交给 DeepSeek Flash。确认方案后，预约写入演示课表。</p>
+<p class="foot">提交请求时，附件和规划所需的课表信息会发送给 DeepSeek。</p><button data-mode="deepseek">进入演示版　→</button></section>
+<section class="card"><small>本地部署 · 上机实验</small><h2>实际推理版</h2><p>连接部署在本地或 SSH 隧道后的 Qwen。附件使用本机 OCR 和 Whisper。两个版本各自保存预约。</p><div class="config">Qwen3-14B-AWQ<br>vLLM · OpenAI 兼容端点</div><p class="foot">进入页面即可查看课表。生成方案时需要已运行的模型服务。</p><button class="outline" data-mode="local">进入实际推理版　→</button></section></div>
+<p id="status" role="status"></p></main></body></html>
